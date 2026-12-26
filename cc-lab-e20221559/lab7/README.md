@@ -2,10 +2,10 @@
 
 Copy this template to `cc-lab-YOUR_ID/lab7/README.md` in your own repository. Follow [the instructions](lab7-instruction.md). Put your screenshots in `lab7/images/` and your three scripts in `lab7/`.
 
-- **Student name:**
-- **Student ID:**
-- **Learner Lab user name:**
-- **Date completed:**
+- **Student name:** Sophat Odom
+- **Student ID:** e20221559
+- **Learner Lab user name:** Sophat Odom
+- **Date completed:** 26/12/2026
 
 ---
 
