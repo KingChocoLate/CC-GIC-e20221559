@@ -28,10 +28,10 @@ Copy this template to `cc-lab-YOUR_ID/lab8/README.md` in your own repository. Fo
 
 | Service | Monthly cost (USD) | 12-month cost (USD) |
 |---|---:|---:|
-| Elastic Load Balancing | | |
-| Amazon EC2 | | |
-| Amazon RDS for MySQL | | |
-| **Total** | | |
+| Elastic Load Balancing | 51.47 | 617.64 |
+| Amazon EC2 | 32.19 | 386.31 |
+| Amazon RDS for MySQL | 285.07 | 3420.84 |
+| **Total** | 368.73 | 4424.76 |
 
 ## 5. CSV export
 
